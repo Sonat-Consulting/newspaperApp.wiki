@@ -8,6 +8,13 @@ Her er en oversikt over innhold i fagdagen.
 5. [Azure Docker Registry](./Azure-Docker-Registry)
 
 
-# Oppgaver
-[Oppgaver](./Oppgaver/Index)
+# Oppgaver del 1 (Docker og virtuelle maskiner)
+1. Lage en virtuell maskin via et image
+2. 
+3. dsjklsdf
 
+
+# Oppgaver del 2 (Azure Container Instance)
+1. 
+2. 
+3. 
