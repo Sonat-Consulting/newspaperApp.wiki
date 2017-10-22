@@ -1,11 +1,20 @@
 # Finne image som skal brukes til å løse oppgaver
 Vi har laget et Virtual Machine Image som har docker og docker-compose ferdig installert. Du finner dette ved å følge stegene under.
 
-1. Åpne browsere din og skriv inn: [https://portal.azure.com](https://portal.azure.com) Du vil da se en side som ser noenlunde slik ut:
+1. Åpne browsere din og skriv inn: [https://portal.azure.com](https://portal.azure.com) Du vil da se en side som ser noenlunde ut som på bildet under. Trykk på "All resources"
 ![Portalen](./images/image/1_Dashboard.PNG)
 
-2. Trykk på "All resources", deretter velger du "Sonat Playground" på subscription filteret
+2. I filteret finner du "Sonat Playground" på subscription, velg slik at du bare ser ressurser knyttet til dette
 ![Resouces](./images/image/1_1_Resources.PNG)
 
 3. Se etter "AzureFagdagUbuntu1604-image
 ![Ubuntu Image](./images/image/2_UbuntuImage.PNG)
+
+4. Trykk på "AzureFagdagUbuntu1604-image", her velger du "Create VM"
+![Ubuntu Image selected](./images/image/3_UbuntuImageCreateVM.PNG)
+
+5. Fyll ut ønskede opplysninger. NB! Dersom du lager en ny "Resource Group" blir det lettere for deg seinere å finne igjen tjenester du har opprettet.
+![Settings a](./images/image/4_Settings_a.PNG)
+
+6. Velg så instans type. Dersom du bare ser et begrenset antall, trykk "View All" bla til du ser DS2_V2 Standard
+![Instance Type](./images/image/5_InstanceType.PNG)
