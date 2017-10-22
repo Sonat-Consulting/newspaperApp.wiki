@@ -1,2 +1,0 @@
-Her er eksempel på bruk av et Azure Virtual Machine Image
-#########################################################
