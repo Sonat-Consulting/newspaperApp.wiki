@@ -1,6 +1,0 @@
-Oversikt
-##########
-1. AzurePortal_
-
-.. AzurePortal: azureportal
-
