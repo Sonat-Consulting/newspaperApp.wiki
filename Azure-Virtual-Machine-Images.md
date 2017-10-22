@@ -16,5 +16,5 @@ Vi har laget et Virtual Machine Image som har docker og docker-compose ferdig in
 5. Fyll ut ønskede opplysninger. NB! Dersom du lager en ny "Resource Group" blir det lettere for deg seinere å finne igjen tjenester du har opprettet.
 ![Settings a](./images/image/4_Settings_a.PNG)
 
-6. Velg så instans type. Dersom du bare ser et begrenset antall, trykk "View All" bla til du ser DS2_V2 Standard
+6. Velg så instans type. Dersom du bare ser et begrenset antall, trykk "View All" bla til du ser DS2_V2 Standard. Denne skal ha 2 vCPU'er og 7 GB minne.
 ![Instance Type](./images/image/5_InstanceType.PNG)
