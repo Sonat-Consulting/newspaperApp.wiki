@@ -5,3 +5,4 @@
 3. [Docker-Compose](./Docker-Compose)
 4. [Portainer](./Portainer)
 5. [Azure Docker Registry](./Azure-Docker-Registry)
+6. [Azure Docker Instances](./Azure-Docker-Instances)
