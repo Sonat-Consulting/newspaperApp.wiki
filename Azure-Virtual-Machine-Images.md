@@ -1,5 +1,6 @@
-# Finne image som skal brukes til å løse oppgaver
 Vi har laget et Virtual Machine Image som har docker og docker-compose ferdig installert. Du finner dette ved å følge stegene under.
+
+## Oppgave 2 - Virtual Machines
 
 1. Åpne browsere din og skriv inn: [https://portal.azure.com](https://portal.azure.com) Du vil da se en side som ser noenlunde ut som på bildet under. Trykk på "All resources"
 ![Portalen](./images/image/1_Dashboard.PNG)
@@ -18,3 +19,5 @@ Vi har laget et Virtual Machine Image som har docker og docker-compose ferdig in
 
 6. Velg så instans type. Dersom du bare ser et begrenset antall, trykk "View All" bla til du ser DS2_V2 Standard. Denne skal ha 2 vCPU'er og 7 GB minne.
 ![Instance Type](./images/image/5_InstanceType.PNG)
+
+Når du har den virtuelle maskinen deployet og klar, kan du fortsette til [Oppgave 3](./Docker-Compose)
