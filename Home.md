@@ -1,10 +1,11 @@
 # Oversikt Azure fagdag 2017
 Her er en oversikt over innhold i fagdagen. 
 
-1. [Azure Virtual Machine Images](./Azure-Virtual-Machine-Images)
-2. [Docker-Compose](./Docker-Compose)
-3. [Portainer](./Portainer)
-4. [Azure Docker Registry](./Azure-Docker-Registry)
+1. [Azure Resource Groups](./Azure-Groups)
+2. [Azure Virtual Machine Images](./Azure-Virtual-Machine-Images)
+3. [Docker-Compose](./Docker-Compose)
+4. [Portainer](./Portainer)
+5. [Azure Docker Registry](./Azure-Docker-Registry)
 
 
 # Oppgaver del 1 (Docker og virtuelle maskiner)
