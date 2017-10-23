@@ -19,3 +19,4 @@ Alle tjenester vi skal benytte oss av under denne fagdagen ligger tilgjengelig u
 3. Under "Resource Groups" vil du da finne alle ressurer knyttet til nruppen din når du oppretter tjenester.
 ![List](./images/resource/3_List.PNG)
  
+ Du har nå opprettet deg en resource group, og er klar til å fortsette på [Oppgave2](./Azure-Virtual-Machine-Images)
