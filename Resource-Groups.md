@@ -1,2 +1,1 @@
-# Resource Groups
 Resource Groups grupperer tjenester, slikt at de blir lett å overvåke, søke etter, endre og deploye. Her bør du velge **West Europe** eller **North Europe**, siden ikke alle regioner har alle tjenester vi er ute etter under denne fagdagen.
