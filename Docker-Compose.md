@@ -12,13 +12,13 @@ git clone https://github.com/Modulus/portainerSetup.git
 ```
 cd portainerSetup
 ```
-4. Kjør opp container oppsettet med docker-compse
+4. Kjør opp container oppsettet med docker-compose
 ```
 docker-compose up -d
 ```
 5. Sjekker docker-compose logger
 ```
-docker-comose logs
+docker-compose logs
 ```
 
 Du er nå ferdig og kan fortsette til [Oppgave 4](./Portainer)
