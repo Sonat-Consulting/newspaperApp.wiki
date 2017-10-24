@@ -3,6 +3,7 @@ Du må ha fullført [Oppgave 4](./Security-Groups) før du kan ta denne oppgaven
 
 1. Finn "Public IP address" til den virtuelle maskinen du laget tidligere
 2. Åpne en nettleser fane og lim denne inn, og legg til /portainer "http://ipadresse/portainer" trykk Enter
+![Url](./images/portainer/0_PortainerIp.PNG)
 
 3. Du vil nå få spørsmål om å opprette en admin bruker i portainer. Gjør dette.
 ![Portainer Admin](./images/portainer/1_AdminUser.PNG)
