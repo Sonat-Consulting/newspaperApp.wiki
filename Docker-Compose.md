@@ -4,7 +4,7 @@ Vi har lagt inn et oppsett for docker-compose til deg under portainerSetup
 1. Naviger til "Resource Groups" velg resource group'en du laget i [Oppgave 2](./Azure-Virtual-Machine-Images) 
 ![Resource Groups](./images/resource/1_Menu.PNG)
 
-2. Her velger du maskinen du laget, du vil da få opp detaljene du trenger for å koble til maskinen. Se etter "Public IP", kopier denne ut til neste steg.
+2. Her velger du maskinen du laget, du vil da få opp detaljene du trenger for å koble til maskinen. Se etter "Public IP address", kopier for neste steg.
 ![Public IP](./images/compose/1_Public_ip.PNG)
 
 3. SSH til maskinen du opprette i [Oppgave2](./Azure-Virtual-Machine-Images). Dersom du er usikker på hvordan dette gjøres, følg en av guidene under:
@@ -12,7 +12,7 @@ Vi har lagt inn et oppsett for docker-compose til deg under portainerSetup
 	2. SSH på [mac](http://booster.snabelprat.com/ssh_mac_screens.html)
 4. Clone git repo som har portainer oppsettet vi skal bruke videre i workshoppen (Git skal være installert på maskinen du har laget)
 ```
-git clone https://github.com/Modulus/portainerSetup.git
+git clone https://github.com/Sonat-Consulting/portainerSetup
 ```
 5. cd inn til portainerSetup folderen
 ```
