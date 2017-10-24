@@ -10,7 +10,7 @@ Når du laget maskinen i [Oppgave 2](./Azure-Virtual-Machine-Images) valgte du �
 ![Ports](./images/security/2_Nettworking.PNG)
 
 3. Trykk på "Add inbound port rule"
-![Inbound](./images/security/3_Inbound.PNG)
+![Inbound](./images/security/3_inbound.PNG)
 
 4. Fyll ut port åpninger for port 80 slik
 ![HTTP](./images/security/4_Port80.PNG)
