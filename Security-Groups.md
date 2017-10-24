@@ -6,8 +6,7 @@ Når du laget maskinen i [Oppgave 2](./Azure-Virtual-Machine-Images) valgte du �
 1. Velg din Resource Group i filteret
 ![Resource Group](./images/resource/4_Group.PNG)
 
-2. Trykk på den virtuelle maskinen du laget i  [Oppgave 2](./Azure-Virtual-Machine-Images). Evt. ser du etter en ressurs med type "Virtual Machine" Når du får opp settings, velger du "Networking"
-Du vil her få opp regler for portåpninger.
+2. Trykk på den virtuelle maskinen du laget i  [Oppgave 2](./Azure-Virtual-Machine-Images). Evt. ser du etter en ressurs med type "Virtual Machine" Når du får opp settings, velger du "Networking". Du vil her få opp regler for portåpninger.
 ![Ports](./images/security/2_Nettworking.PNG)
 
 3. Trykk på "Add inbound port rule"
