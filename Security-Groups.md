@@ -13,6 +13,7 @@
 ![Inbound](./images/security/3_inbound.PNG)
 
 5. Fyll ut port åpninger for port 80 slik
-![HTTP](./images/security/4_Port80.PNG)
+
+![HTTP](./images/security/4_Port.PNG)
 
 Du er nå ferdig med Oppgave 4 og kan fortsette med [Oppgave 5](./Portainer)
