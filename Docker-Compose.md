@@ -10,6 +10,7 @@ Vi har lagt inn et oppsett for docker-compose til deg under portainerSetup
 3. SSH til maskinen du opprette i [Oppgave2](./Azure-Virtual-Machine-Images). Dersom du er usikker på hvordan dette gjøres, følg en av guidene under:
 	1. SSH på windows med [Putty](http://booster.snabelprat.com/win-putty-guide.html)
 	2. SSH på [mac](http://booster.snabelprat.com/ssh_mac_screens.html)
+	3. NB! *Dersom du benyttet deg av "sjefen" som brukernavn, legger vi ut passordet til denne brukeren på slack*
 4. Clone git repo som har portainer oppsettet vi skal bruke videre i workshoppen (Git skal være installert på maskinen du har laget)
 ```
 git clone https://github.com/Sonat-Consulting/portainerSetup
@@ -20,11 +21,11 @@ cd portainerSetup
 ```
 6. Kjør opp container oppsettet med docker-compose
 ```
-docker-compose up -d
+sudo docker-compose up -d
 ```
 7. Sjekker docker-compose logger
 ```
-docker-compose logs
+sudo docker-compose logs
 ```
 
 Du er nå ferdig og kan fortsette til [Oppgave 4](./Security-Groups)
