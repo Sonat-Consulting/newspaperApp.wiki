@@ -1,19 +1,18 @@
 ## Oppgave 4 - Security Groups
-Når du laget maskinen i [Oppgave 2](./Azure-Virtual-Machine-Images) valgte du å opprette en sikkerhets gruppe knyttet til denne virtuelle maskinen. Åpne "All resources" via Azure hovedmenyen
+1. Når du laget maskinen i [Oppgave 2](./Azure-Virtual-Machine-Images) valgte du å opprette en sikkerhets gruppe knyttet til denne virtuelle maskinen. Åpne "All resources" via Azure hovedmenyen
 
 ![Resources](./images/resource/1_Menu.PNG)
 
-1. Velg din Resource Group i filteret
+2. Velg din Resource Group i filteret
 ![Resource Group](./images/resource/4_Group.PNG)
 
-2. Trykk på den virtuelle maskinen du laget i  [Oppgave 2](./Azure-Virtual-Machine-Images). Evt. ser du etter en ressurs med type "Virtual Machine" Når du får opp settings, velger du "Networking". Du vil her få opp regler for portåpninger.
+3. Trykk på den virtuelle maskinen du laget i  [Oppgave 2](./Azure-Virtual-Machine-Images). Evt. ser du etter en ressurs med type "Virtual Machine" Når du får opp settings, velger du "Networking". Du vil her få opp regler for portåpninger.
 ![Ports](./images/security/2_Nettworking.PNG)
 
-3. Trykk på "Add inbound port rule"
+4. Trykk på "Add inbound port rule"
 ![Inbound](./images/security/3_inbound.PNG)
 
-4. Fyll ut port åpninger for port 80 slik
+5. Fyll ut port åpninger for port 80 slik
 ![HTTP](./images/security/4_Port80.PNG)
-
 
 Du er nå ferdig med Oppgave 4 og kan fortsette med [Oppgave 5](./Portainer)
