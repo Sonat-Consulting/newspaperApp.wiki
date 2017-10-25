@@ -24,7 +24,7 @@ Vi har laget et Virtual Machine Image som har docker og docker-compose ferdig in
 7. Så kommer instillinger på IP adresse, security group, Virtual Network osv. Dersom du ikke velger noe her, vil alt det du trenger bli opprettet her. Bla til bunnen her og trykk "OK"
 ![Settings b](./images/image/4_Settings_b.PNG)
 
-*. Siste innstiling er Diagonstisk storage account. Velg å lage en ny, som på de andre puntene over.
+* Siste innstiling er Diagonstisk storage account. Velg å lage en ny, som på de andre puntene over.
 ![settings b2](./images/image/4_Settings_b2.PNG)
 
 
