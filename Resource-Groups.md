@@ -10,7 +10,7 @@ Alle tjenester vi skal benytte oss av under denne fagdagen ligger tilgjengelig u
 
 ## Oppgave 1 - Resource Groups
 
-1. Naviger til Azure hoved menyen på hoved siden [https://portal.azure.com](https://portal.azure.com)
+1. Naviger til Azure hovedmenyen på hoved siden [https://portal.azure.com](https://portal.azure.com)
  ![Menu](./images/resource/1_Menu.PNG)
  
 2. Trykk på "Add" og fyll inn ønskede detaljer. *Husk å velge et navn du klarer å huske, slik at du lett finner igjen tjenestene du oppretter!*
