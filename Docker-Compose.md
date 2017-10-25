@@ -1,7 +1,7 @@
 Vi har lagt inn et oppsett for docker-compose til deg under portainerSetup
 
 ## Oppgave 3
-1. Naviger til "Resource Groups" velg resource group'en du laget i [Oppgave 2](./Azure-Virtual-Machine-Images) 
+1. Naviger til "Resource Groups" velg resource group'en du laget i [Oppgave 1](./Azure-Virtual-Machine-Images) 
 ![Resource Groups](./images/resource/1_Menu.PNG)
 
 2. Her velger du maskinen du laget, du vil da få opp detaljene du trenger for å koble til maskinen. Se etter "Public IP address", kopier for neste steg.
