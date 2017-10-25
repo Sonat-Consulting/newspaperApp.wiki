@@ -22,9 +22,9 @@ Vi har laget et Virtual Machine Image som har docker og docker-compose ferdig in
 ![Instance Type](./images/image/5_InstanceType.PNG)
 
 7. Så kommer instillinger på IP adresse, security group, Virtual Network osv. Dersom du ikke velger noe her, vil alt det du trenger bli opprettet her. Bla til bunnen her og trykk "OK"
-[!Settings b](./images/image/4_settings_b.PNG)
+![Settings b](./images/image/4_Settings_b.PNG)
 
-
+![settings b2](./images/image/4_Settings_b2.PNG)
 
 
 Når du har den virtuelle maskinen deployet og klar, kan du fortsette til [Oppgave 3](./Docker-Compose)

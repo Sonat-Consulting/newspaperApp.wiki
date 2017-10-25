@@ -1,5 +1,5 @@
 ## Oppgave 5
-Du må ha fullført [Oppgave 4](./Security-Groups) før du kan ta denne oppgaven. Dersom du kjenner godt til docker og docker-compose, kan du godt løse de andre oppgavene ute Portainer. Men resten av oppgavene benytter seg av dette verktøyet.
+Du må ha fullført [Oppgave 4](./Security-Groups) før du kan ta denne oppgaven. Dersom du kjenner godt til docker og docker-compose, kan du godt løse de andre oppgavene uten Portainer. Men resten av oppgavene benytter seg av dette verktøyet.
 
 1. Finn "Public IP address" til den virtuelle maskinen du laget tidligere
 2. Åpne en nettleser fane og lim denne inn, og legg til /portainer "http://ipadresse/portainer" trykk Enter

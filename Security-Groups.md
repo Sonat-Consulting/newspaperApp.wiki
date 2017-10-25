@@ -12,7 +12,7 @@
 4. Trykk på "Add inbound port rule"
 ![Inbound](./images/security/3_inbound.PNG)
 
-5. Fyll ut port åpninger for port 80 slik
+5. Fyll ut port åpninger for port 80 slik. Trykk "OK"
 
 ![HTTP](./images/security/4_Port.PNG)
 
