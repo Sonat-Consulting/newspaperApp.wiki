@@ -1,6 +1,5 @@
 ## Oppgave 4 - Security Groups
 1. Når du laget maskinen i [Oppgave 2](./Azure-Virtual-Machine-Images) valgte du å opprette en sikkerhets gruppe knyttet til denne virtuelle maskinen. Åpne "All resources" via Azure hovedmenyen
-
 ![Resources](./images/resource/1_Menu.PNG)
 
 2. Velg din Resource Group i filteret
