@@ -79,6 +79,6 @@ Dersom du trykker på "Containers" får du opp en liste over status på alle con
 
 ![Staring](./images/registry/16_Staring.PNG)
 
-Etter en liten stund skal containeren kjøre og være "healthy"
+Etter en liten stund skal containeren kjøre og være "healthy". Husk du må trykke på "Refresh" her
 
 ![Healty](./images/registry/containers_finished.PNG)
