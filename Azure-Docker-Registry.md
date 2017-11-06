@@ -27,7 +27,7 @@ Du skal nå opprette en container registry for docker containere. Deretter skal 
 ![Password](./images/registry/5_Passwords.PNG)
 
 7. Åpne en ny fane i nettleseren din, åpne så portainer dashboardet på portainer instansen du laget i [Oppgave 5](./Portainer)
-![Portainer Dashboard](./images/portainer/3_Dashboard)
+![Portainer Dashboard](./images/portainer/3_Dashboard.PNG)
 
 6. Under "Portainer Settings" velger du "Docker Registries"
 
