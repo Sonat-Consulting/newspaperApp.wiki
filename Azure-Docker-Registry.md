@@ -75,6 +75,8 @@ TODO: Legg til bilde
 
 ![Start](./images/registry/15_StartContainer.PNG)
 
+Dersom du trykker på "Containers" får du opp en liste over status på alle containere på vm'en din.
+
 ![Staring](./images/registry/16_Staring.PNG)
 
 Etter en liten stund skal containeren kjøre og være "healthy"
