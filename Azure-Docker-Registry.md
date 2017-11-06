@@ -64,15 +64,19 @@ Vent til du får beskjed at upload gikk bra
 11. Du skal nå lage en container instans av denne. Husk å stoppe en evt. newspaperApp container, dersom du har en kjørende. I menyen til portainer, trykker du på "Containers" -> "Add container"
 TODO: Legg til bilde
 
-*. Fyll så ut instillinger for newspaperApp containeren. Husk at port 5000 må eksponeres, slik at nginx kan nå containeren internt. Trykk på "map additional ports" og legg inn 5000 og 5000
+..* Fyll så ut instillinger for newspaperApp containeren. Husk at port 5000 må eksponeres, slik at nginx kan nå containeren internt. Trykk på "map additional ports" og legg inn 5000 og 5000
 
 ![CreateContainer](./images/registry/14_CreateContainer.PNG)
 
-*. Legg inn en variablel under "Env", trykk "add environment variable" og sett "ARTICLE_AMOUNT" til en fornuftig verdi. (Her satt til 25). Dette er for å begrense hvor mange articler som blir parset av appliaksjonen.
+..* Legg inn en variablel under "Env", trykk "add environment variable" og sett "ARTICLE_AMOUNT" til en fornuftig verdi. (Her satt til 25). Dette er for å begrense hvor mange articler som blir parset av appliaksjonen.
 ![Environment vars](./images/registry/19_container.PNG)
 
 12. Trykk så på "Start container"
 
 ![Start](./images/registry/15_StartContainer.PNG)
 
-![Staring](./images/registry/16_staring.PNG)
+![Staring](./images/registry/16_Staring.PNG)
+
+Etter en liten stund skal containeren kjøre og være "healthy"
+
+![Healty](./images/registry/containers_finished.PNG)
