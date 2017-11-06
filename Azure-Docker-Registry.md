@@ -29,7 +29,7 @@ Du skal nå opprette en container registry for docker containere. Deretter skal 
 7. Åpne en ny fane i nettleseren din, åpne så portainer dashboardet på portainer instansen du laget i [Oppgave 5](./Portainer)
 ![Portainer Dashboard](./images/portainer/3_Dashboard.PNG)
 
-6. Under "Portainer Settings" velger du "Docker Registries"
+6. Under "Portainer Settings" velger du "Registries"
 
 ![Portainer Registry](./images/registry/6_portainer_registries.PNG)
 
@@ -44,3 +44,35 @@ Du skal nå opprette en container registry for docker containere. Deretter skal 
 Resultatet vil da se noenlunde slik ut:
 
 ![Registry added](./images/registry/9_Added.PNG)
+
+9. TODO: Legg til info om newspaper docker image
+
+![Newspaper image](./images/registry/10_Image.PNG)
+
+10. Lag en tag på newspaperApp imaget, knytt dette mot registrien du laget tidligere i oppgaven. Husk å oppgi en versjon, denne kan være vilkårlig. Trykk på "Tag" når du er ferdig
+
+![Tag](./images/registry/10_Tag.PNG)
+
+Trykk så på "Upload"-knappen. (Disken med pil opp) på imaget du nettopp tagget.
+
+![Upload](./images/registry/11_Upload.PNG)
+
+Vent til du får beskjed at upload gikk bra
+
+![Upload ok](./images/registry/12_UploadOK.PNG)
+
+11. Du skal nå lage en container instans av denne. Husk å stoppe en evt. newspaperApp container, dersom du har en kjørende. I menyen til portainer, trykker du på "Containers" -> "Add container"
+TODO: Legg til bilde
+
+*. Fyll så ut instillinger for newspaperApp containeren. Husk at port 5000 må eksponeres, slik at nginx kan nå containeren internt. Trykk på "map additional ports" og legg inn 5000 og 5000
+
+![CreateContainer](./images/registry/14_CreateContainer.PNG)
+
+*. Legg inn en variablel under "Env", trykk "add environment variable" og sett "ARTICLE_AMOUNT" til en fornuftig verdi. (Her satt til 25). Dette er for å begrense hvor mange articler som blir parset av appliaksjonen.
+![Environment vars](./images/registry/19_container.PNG)
+
+12. Trykk så på "Start container"
+
+![Start](./images/registry/15_StartContainer.PNG)
+
+![Staring](./images/registry/16_staring.PNG)
