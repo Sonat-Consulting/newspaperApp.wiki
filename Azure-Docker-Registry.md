@@ -63,7 +63,7 @@ Trykk så på "Upload"-knappen. (Disken med pil opp) på imaget du nettopp tagge
 
 ![Upload](./images/newspaperApp/4_Upload1.PNG)
 
-Vent til du får beskjed at upload gikk bra
+Vent til du får beskjed at upload gikk bra. NB! Dette kan ta litt tid, så vær vennlig å vente...
 
 ![Upload ok](./images/newspaperApp/5_Upload2.PNG)
 
@@ -73,11 +73,11 @@ Vent til du får beskjed at upload gikk bra
 
 ![Containers Add](./images/newspaperApp/7_AddContainer.PNG)
 
-..* Fyll så ut instillinger for newspaperApp containeren. Husk at port 5000 må eksponeres, slik at nginx kan nå containeren internt. Trykk på "map additional ports" og legg inn 5000 og 5000
+* Fyll så ut instillinger for newspaperApp containeren. Husk at port 5000 må eksponeres, slik at nginx kan nå containeren internt. Trykk på "map additional ports" og legg inn 5000 og 5000
 
 ![CreateContainer](./images/registry/14_CreateContainer.PNG)
 
-..* Legg inn en variablel under "Env", trykk "add environment variable" og sett "ARTICLE_AMOUNT" til en fornuftig verdi. (Her satt til 25). Dette er for å begrense hvor mange articler som blir parset av appliaksjonen.
+* Legg inn en variablel under "Env", trykk "add environment variable" og sett "ARTICLE_AMOUNT" til en fornuftig verdi. (Her satt til 25). Dette er for å begrense hvor mange articler som blir parset av appliaksjonen.
 ![Environment vars](./images/registry/19_container.PNG)
 
 12. Trykk så på "Start container"

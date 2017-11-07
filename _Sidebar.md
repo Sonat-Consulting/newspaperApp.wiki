@@ -5,7 +5,7 @@
 3. [Docker-Compose](./Docker-Compose)
 4. [Security-Groups](./Security-Groups)
 5. [Portainer](./Portainer)
-6. [Azure Docker Registry](./Azure-Docker-Registry)
-7. [NewsPaperApp](./NewsPaperApp)
+6. [NewsPaperApp](./NewsPaperApp)
+7. [Azure Docker Registry](./Azure-Docker-Registry)
 8. [Azure Docker Instances](./Azure-Container-Instances)
 
