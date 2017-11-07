@@ -1,4 +1,4 @@
-## Oppgave 6
+## Oppgave 7
 
 Du skal nå opprette en container registry for docker containere. Deretter skal du knytte denne til portainer instansen du satt opp i [Oppgave 5](./Portainer). Deretter skal du deploye en docker container via Portainer.
 
@@ -45,24 +45,32 @@ Resultatet vil da se noenlunde slik ut:
 
 ![Registry added](./images/registry/9_Added.PNG)
 
-9. TODO: Legg til info om newspaper docker image
+9. Naviger til "Images" i hoved menyen
 
-![Newspaper image](./images/registry/10_Image.PNG)
+![Menu images](./images/newspaperApp/6_Containers.PNG)
+
+![Newspaper image](./images/newspaperApp/1_ImageList.PNG)
 
 10. Lag en tag på newspaperApp imaget, knytt dette mot registrien du laget tidligere i oppgaven. Husk å oppgi en versjon, denne kan være vilkårlig. Trykk på "Tag" når du er ferdig
 
-![Tag](./images/registry/10_Tag.PNG)
+![Tag](./images/newspaperApp/2_Tag.PNG)
+
+
+![Tagged](./images/newspaperApp/3_tagged.PNG)
 
 Trykk så på "Upload"-knappen. (Disken med pil opp) på imaget du nettopp tagget.
 
-![Upload](./images/registry/11_Upload.PNG)
+![Upload](./images/newspaperApp/4_Upload1.PNG)
 
 Vent til du får beskjed at upload gikk bra
 
-![Upload ok](./images/registry/12_UploadOK.PNG)
+![Upload ok](./images/newspaperApp/5_Upload2.PNG)
 
 11. Du skal nå lage en container instans av denne. Husk å stoppe en evt. newspaperApp container, dersom du har en kjørende. I menyen til portainer, trykker du på "Containers" -> "Add container"
-TODO: Legg til bilde
+
+![Containers](./images/newspaperApp/6_Containers.PNG)
+
+![Containers Add](./images/newspaperApp/7_AddContainer.PNG)
 
 ..* Fyll så ut instillinger for newspaperApp containeren. Husk at port 5000 må eksponeres, slik at nginx kan nå containeren internt. Trykk på "map additional ports" og legg inn 5000 og 5000
 

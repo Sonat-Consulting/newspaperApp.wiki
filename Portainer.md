@@ -18,4 +18,4 @@ Du må ha fullført [Oppgave 4](./Security-Groups) før du kan ta denne oppgaven
 
 ![Dashboard](./images/portainer/3_Dashboard.PNG)
 
-Du er nå klar til å begynne på [Oppgave 6](./Azure-Docker-Registry)
+Du er nå klar til å begynne på [Oppgave 6](./NewsPaperApp)
