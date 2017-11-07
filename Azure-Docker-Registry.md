@@ -55,6 +55,7 @@ Resultatet vil da se noenlunde slik ut:
 
 ![Tag](./images/newspaperApp/2_Tag.PNG)
 
+Du vil få en melding når taggingen gikk bra
 
 ![Tagged](./images/newspaperApp/3_tagged.PNG)
 
