@@ -91,3 +91,25 @@ Dersom du trykker på "Containers" får du opp en liste over status på alle con
 Etter en liten stund skal containeren kjøre og være "healthy". Husk du må trykke på "Refresh" her
 
 ![Healty](./images/registry/containers_finished.PNG)
+
+
+13. For å teste at api'et du nå har deployet funger, må du åpne en ny port. I hovedmenyen velger du "Virtual Machines". Her velger du maskinene du laget tidligere.
+
+![Virtual Machines](./images/newspaperApp/8_VM.PNG)
+
+
+14. Åpne "Networking" i settings for maskinen din.
+
+![Networking](./images/newspaperApp/9_Networking.PNG)
+
+15. Trykk på "Add inbound rule"
+
+![Inbound](./images/newspaperApp/10_Inbound.PNG)
+
+16. Fyll ut portinstillinger slik
+
+![Ports](./images/newspaperApp/11_Port.PNG)
+
+17. Åpne nettleseren din med public ip og port 5000. Du må også ha en request parameter. Fra eksempelet blir dette da http://13.79.224.165:5000/?url=vg.no
+
+![Test](./images/newsPaperApp/12_Test.PNG)
