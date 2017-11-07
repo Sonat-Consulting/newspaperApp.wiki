@@ -17,3 +17,5 @@ Du må ha fullført [Oppgave 4](./Security-Groups) før du kan ta denne oppgaven
 5. Du får nå opp dashboardet til portainer. Se deg litt rundt her for å bli kjent. Legg spesielt merke til "Images" og "Containers"
 
 ![Dashboard](./images/portainer/3_Dashboard.PNG)
+
+Du er nå klar til å begynne på [Oppgave 6](./Azure-Docker-Registry)
