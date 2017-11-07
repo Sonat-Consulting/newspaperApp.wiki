@@ -14,4 +14,6 @@
 5. Fyll ut port åpninger for port 80 slik. Trykk "OK"
 ![HTTP](./images/security/4_Port.PNG)
 
+6. I denne fanen vil du se "Public IP" øvers på skjermen. Kopier denne ut og lim denne inn i en ny fane i nettleseren din, legg til /portainer slik at det da blir http://13.79.224.165/portainer i dette eksempelet. Bytt da ipadressen ut med din public ip.
+![IP](./images/security/5_Ip.PNG)
 Du er nå ferdig med Oppgave 4 og kan fortsette med [Oppgave 5](./Portainer)
