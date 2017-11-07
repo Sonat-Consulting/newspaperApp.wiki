@@ -102,14 +102,14 @@ Etter en liten stund skal containeren kjøre og være "healthy". Husk du må try
 
 ![Networking](./images/newspaperApp/9_Networking.PNG)
 
-15. Trykk på "Add inbound rule"
+15. Trykk på "Add inbound port rule"
 
 ![Inbound](./images/newspaperApp/10_Inbound.PNG)
 
-16. Fyll ut portinstillinger slik
+16. Fyll ut portinstillinger slik. Du trenger å eksponere port 5000, siden det er denne som er satt opp for denne containeren tidligere i denne oppgaven.
 
 ![Ports](./images/newspaperApp/11_Port.PNG)
 
 17. Åpne nettleseren din med public ip og port 5000. Du må også ha en request parameter. Fra eksempelet blir dette da http://13.79.224.165:5000/?url=vg.no
 
-![Test](./images/newsPaperApp/12_Test.PNG)
+![Test](./images/newspaperApp/12_Test.PNG)
