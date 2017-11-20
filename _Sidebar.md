@@ -7,5 +7,4 @@
 5. [Portainer](./Portainer)
 6. [NewsPaperApp](./NewsPaperApp)
 7. [Azure Docker Registry](./Azure-Docker-Registry)
-8. [Azure Docker Instances](./Azure-Container-Instances)
 
