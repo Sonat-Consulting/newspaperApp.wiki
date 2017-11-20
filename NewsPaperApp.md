@@ -15,7 +15,7 @@ git clone https://github.com/Sonat-Consulting/newspaperApp.git
 ```
 cd newspaperApp
 ```
-4. Bruk docker-compose til å bygge containeren. *Veldig viktig at du velger "build" her og ikke starter en container basert på Docker Imaget du bygger i dette steget* 
+4. Bruk docker-compose til å bygge containeren. *Veldig viktig at du velger "build" her* 
 ```
 docker-compose build
 ```

@@ -6,6 +6,6 @@ Her er en oversikt over innhold i fagdagen.
 3. [Docker-Compose](./Docker-Compose)
 4. [Security-Groups](./Security-Groups)
 5. [Portainer](./Portainer)
-6. [Azure Docker Registry](./Azure-Docker-Registry)
-7. [Azure Docker Instances](./Azure-Docker-Instances)
+6. [Docker container](./Azure-Docker-Registry)
+7. [Azure Docker Registry](./Azure-Docker-Instances)
 
