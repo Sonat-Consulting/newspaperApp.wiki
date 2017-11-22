@@ -1,5 +1,5 @@
 # Laboppgaver Azure fagdag 2017 - Del 1
-Her er oppgaver knyttet til Auzure Virtual Machines og Docker relatert tjenester. Målet med del 1, er å få opp et rest API som skraper data fra en oppgitt nyhetsside og leverer artikler som json data med bla. nøkkelord, oppsummering.
+Her er oppgaver knyttet til Azure Virtual Machines og Docker relatert tjenester. Målet med del 1, er å få opp et rest API som skraper data fra en oppgitt nyhetsside og leverer artikler som json data med bla. nøkkelord, oppsummering. Og ikke minst lære å bruke tjenestene listet under i oppgave listen.
 
 ![data](./images/newspaperApp/13_Data.PNG)
   
