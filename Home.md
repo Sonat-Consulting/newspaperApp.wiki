@@ -3,6 +3,7 @@ Her er oppgaver knyttet til Auzure Virtual Machines og Docker relatert tjenester
 
 ![data](./images/newspaperApp/13_Data.PNG)
   
+# Laboppgaver - Del 1
 
 1. [Resource Groups](./Resource-Groups)
 2. [Azure Virtual Machine Images](./Azure-Virtual-Machine-Images)
