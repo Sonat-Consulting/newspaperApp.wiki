@@ -9,7 +9,7 @@ Her er oppgaver knyttet til Azure Virtual Machines og Docker relatert tjenester.
 6. [Docker container](./Azure-Docker-Registry)
 7. [Azure Docker Registry](./Azure-Docker-Instances)
 
-## Exempel på ferdig resultat
+## Exempel på json data
 
 ![data](./images/newspaperApp/13_Data.PNG)
   
