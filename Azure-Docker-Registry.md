@@ -113,3 +113,5 @@ Etter en liten stund skal containeren kjøre og være "healthy". Husk du må try
 17. Åpne nettleseren din med public ip og port 5000. Du må også ha en request parameter. Fra eksempelet blir dette da http://13.79.224.165:5000/?url=vg.no
 
 ![Test](./images/newspaperApp/12_Test.PNG)
+
+Du er nå ferdig med alle oppgavene i denne delen :D
