@@ -17,7 +17,7 @@ cd newspaperApp
 ```
 4. Bruk docker-compose til å bygge containeren. *Veldig viktig at du velger "build" her* 
 ```
-docker-compose build
+sudo docker-compose build
 ```
 
 5. Åpne Portainer urlen du åpnet i [Oppgave 5](/.Portainer)
