@@ -6,8 +6,8 @@ Her er oppgaver knyttet til Azure Virtual Machines og Docker relatert tjenester.
 3. [Docker-Compose](./Docker-Compose)
 4. [Security-Groups](./Security-Groups)
 5. [Portainer](./Portainer)
-6. [Docker container](./Azure-Docker-Registry)
-7. [Azure Docker Registry](./Azure-Docker-Instances)
+6. [NewsPaperApp](./NewsPaperApp)
+7. [Azure Docker Registry](./Azure-Docker-Registry)
 
 ## Eksempel på json data
 
